@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-04T05:46:14.573Z",
-  "generator": "1.2.1",
+  "generatedAt": "2026-12-04T06:00:45.722Z",
+  "generator": "1.2.2",
   "name": "sous-recipes",
   "namespaces": {
     "cli": {
@@ -1776,6 +1776,33 @@
           "releasedAt": "2026-12-04T05:46:14.573Z",
           "subscribes": [],
           "tag": "core/sous-skills@1.2.1",
+          "variables": [
+            {
+              "default": "prompts/skills",
+              "description": "This recipe teaches agents to write skills of their own, and a skill's source is not the compiled copy sous builds into the agent directories. This setting says where those sources are kept: the create-skill skill writes new skills there, and the about-sous and about-agent-skills skills point agents at it when they go looking. The default keeps them in a prompts directory at the project root, but any path works, either relative to the project root or absolute.",
+              "env": "SKILLS_ROOT",
+              "example": "prompts/skills",
+              "name": "skillsRoot",
+              "prompt": "Where should this project's own skills be kept?",
+              "required": true,
+              "scope": "shared",
+              "secret": false,
+              "type": "path",
+              "validate": {
+                "minLength": 1
+              }
+            }
+          ]
+        },
+        "1.2.2": {
+          "dependencies": {},
+          "depends": [],
+          "hash": "sha256-458b5f4bdf57813bb874c62d651cf811a08a17ff92f8372a42e49c1b2def7bc0",
+          "prerelease": false,
+          "recommends": [],
+          "releasedAt": "2026-12-04T06:00:45.722Z",
+          "subscribes": [],
+          "tag": "core/sous-skills@1.2.2",
           "variables": [
             {
               "default": "prompts/skills",
