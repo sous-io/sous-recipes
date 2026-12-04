@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-04T06:00:45.722Z",
+  "generatedAt": "2026-12-04T06:27:28.573Z",
   "generator": "1.2.2",
   "name": "sous-recipes",
   "namespaces": {
@@ -35,10 +35,18 @@
       "description": "Task tracking, branch conventions and issue-board practice: the recipes that shape how a unit of work starts, is recorded, and finishes."
     }
   },
-  "recipes": {
+  "recipes": {},
+  "retired": {
     "cli/command-design": {
       "description": "Principles for designing command-line interfaces in any language: inferring intent and defaulting sensibly, informed consent over prevention, safe and non-interactive behavior, consistent flag naming and flag grammar, network and remote reads, plan-then-confirm execution, and plain factual output, with action skills for creating a new command and for updating an existing one.",
       "path": "recipes/cli/command-design",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/cli/command-design",
+          "key": "cli/command-design",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-0e118b4221b7592fff1688f536753d7cdaedd11d8018d4f6334862e44734c0f0",
@@ -67,6 +75,13 @@
     "communication/agent-conduct": {
       "description": "Always-loaded conduct rules for an agent working with a person: a question is not an instruction, solve the whole problem, keep durable memories in tracked sources, quote a source's exact words behind every assertion based on what it said, label every rule it writes as a ruling or an inference and read unsourced rules as tentative, respect the user's time (research before asking, no hangers, links, numbered points, one report), show a requested draft in chat instead of sending it, and take outward actions (pushes, pull requests, merges, releases, issues, comments, messages) only as far as this project's settings allow; plus partials for quoting, rulings and provenance, replying to questions, and reporting back, and the /create-reply command, which drafts replies that quote each question before answering it.",
       "path": "recipes/communication/agent-conduct",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/communication/agent-conduct",
+          "key": "communication/agent-conduct",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {
@@ -473,6 +488,13 @@
     "communication/control-flow": {
       "description": "Generic interaction skills for steering a session: approve a plan and proceed, ask for an opinion without acting, repeat the last instruction, hand any work to background agents while the conversation carries on, run a research task across background sub-agents, and walk through what needs the user's input one item at a time.",
       "path": "recipes/communication/control-flow",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/communication/control-flow",
+          "key": "communication/control-flow",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {
@@ -541,6 +563,13 @@
     "communication/plain-speech": {
       "description": "Speaking plainly: the rules for writing a reader who was not there can understand, as a memory, a topic skill and a short partial other commands include, plus the commands /q (answer a question plainly) and /speak-plainly and /wtf (say the last message again, plainly).",
       "path": "recipes/communication/plain-speech",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/communication/plain-speech",
+          "key": "communication/plain-speech",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-6f4966daa90dc8ec1d153f7c7bdaede5d5300938d3dd7ca321ddde32edd07d1f",
@@ -583,6 +612,13 @@
     "core/sous-skills": {
       "description": "The skills that teach an agent what sous is and how it works: which files sous owns and must never be hand-edited, how a sous configuration is written and debugged, the .tpl. template convention and LiquidJS syntax, what an agent skill is and how to create one, and how a recipe repository and a recipe work.",
       "path": "recipes/core/sous-skills",
+      "replacements": [
+        {
+          "declared": "github://sous-io/sous/core/sous-skills",
+          "key": "core/sous-skills",
+          "repo": "github.com/sous-io/sous"
+        }
+      ],
       "versions": {
         "0.1.1": {
           "hash": "sha256-ec4b67b0a6fef452e3b69fa13c17688e7019930b2bbbba36e9c8e772f21c7d05",
@@ -1826,6 +1862,13 @@
     "engineering/design-tenets": {
       "description": "Design tenets for software people enjoy using: start from the ideal experience and compromise only at named walls, keep one implementation per concern, make the same input mean the same thing everywhere, and accept every reasonable form of an intent while storing only the canonical one.",
       "path": "recipes/engineering/design-tenets",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/engineering/design-tenets",
+          "key": "engineering/design-tenets",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-6c08cc8f33ae0d20ee7ee767a11015fd29e7a4014448a3ab80bb6964b6df160d",
@@ -1838,6 +1881,13 @@
     "experimental/batch-inference": {
       "description": "EXPERIMENTAL. Batch inference for large decision tasks: scripted API calls in place of agent sessions, prompt refinement against a human answer key, and fallback chains from cheap models to expensive ones, with notes on models and providers and an unfinished evaluation harness.",
       "path": "recipes/experimental/batch-inference",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/experimental/batch-inference",
+          "key": "experimental/batch-inference",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "0.1.0": {
           "dependencies": {},
@@ -1854,6 +1904,13 @@
     "omakase/house": {
       "description": "The standard set of recipes, chosen for you: the conduct, plain-speech and session-steering rules, evidence and verification, sub-agent delegation, per-branch task files, work while the user is away, sources of truth, improving the agent's own instructions, the design tenets, and temporary public URLs to local ports.",
       "path": "recipes/omakase/house",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/omakase/house",
+          "key": "omakase/house",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {
@@ -2044,6 +2101,13 @@
     "quality/build-and-check-speed": {
       "description": "Faster developer iteration: how to measure and cut the time spent waiting on lint, typechecks, tests, builds, the dev loop and CI, with general guidance for any tool, specific files for common tools, how to build a per-file check command (with a complete example), and the /speed-up-iteration command, which measures a project, proposes fixes and carries out the approved ones.",
       "path": "recipes/quality/build-and-check-speed",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/quality/build-and-check-speed",
+          "key": "quality/build-and-check-speed",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {},
@@ -2070,6 +2134,13 @@
     "reasoning/evidence-and-verification": {
       "description": "State assumptions and verify the ones that matter; verify before asserting, label anything unconfirmed, treat sub-agent output as a lead, run read-only checks directly, and look for root causes.",
       "path": "recipes/reasoning/evidence-and-verification",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/reasoning/evidence-and-verification",
+          "key": "reasoning/evidence-and-verification",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-9634aedf36d0eb9a3e89e7041560320a95640bde48faa7e4d62a16082a1d2eac",
@@ -2092,6 +2163,13 @@
     "tool-usage/automated-browser-tasks": {
       "description": "Headless browser automation driven from the user's own Chrome session: the ctx API, the auth and cookie model, the scriptwriting conventions, and skills for writing, updating and running a browser task.",
       "path": "recipes/tool-usage/automated-browser-tasks",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/tool-usage/automated-browser-tasks",
+          "key": "tool-usage/automated-browser-tasks",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-55a61be3811f6c7ff924812b87163ef2581b1a6ec9d7dd6da67f5daf5c3d5497",
@@ -2233,6 +2311,13 @@
     "tool-usage/chatgpt-images": {
       "description": "Image generation with the OpenAI Images API (the models behind ChatGPT's image generation): the /create-image and /create-image-spread commands, a local selection page for accepting, storing, rejecting, commenting on and editing the results, and an archive of every image with a record of why it was made and where it was used.",
       "path": "recipes/tool-usage/chatgpt-images",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/tool-usage/chatgpt-images",
+          "key": "tool-usage/chatgpt-images",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "0.1.0": {
           "dependencies": {},
@@ -2314,6 +2399,13 @@
     "tool-usage/claude-code": {
       "description": "A map of Claude Code's features for agents: how it works, how to extend it (skills, subagents, hooks, MCP, plugins and mods), parallel and background agents, configuration, surfaces, review and CI, administration and the Agent SDK, with a link to the official documentation page for each.",
       "path": "recipes/tool-usage/claude-code",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/tool-usage/claude-code",
+          "key": "tool-usage/claude-code",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {},
@@ -2340,6 +2432,13 @@
     "tool-usage/cloudflare-tunnels": {
       "description": "Temporary public URLs to local ports with Cloudflare quick tunnels, which need no account: the /create-temporary-cloudflare-tunnel command, a script that downloads cloudflared when needed and lists and stops tunnels across sessions, an optional email login in front of a tunnel, and the fix for each dev server that refuses the tunnel's host name.",
       "path": "recipes/tool-usage/cloudflare-tunnels",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/tool-usage/cloudflare-tunnels",
+          "key": "tool-usage/cloudflare-tunnels",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {},
@@ -2366,6 +2465,13 @@
     "workflow/agent-memory": {
       "description": "Improving the instructions as one of the agent's primary jobs: an always-loaded memory that has the agent constantly find stale, failed, missing, costly, repeated and unrecorded instructions and fix or propose the fix, the about-agent-memory skill (what a memory is, where it lives and how to write one), the /harvest command (scan the session for mistakes, lessons and waste, and propose changes to the instructions, made once the user approves), the /reflect command (why the agent took a recent action, with its sources quoted; changes nothing), and the /mistake command (trace a recent mistake to the instruction behind it, then fix that instruction once the user approves).",
       "path": "recipes/workflow/agent-memory",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/workflow/agent-memory",
+          "key": "workflow/agent-memory",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {
@@ -2467,6 +2573,13 @@
     "workflow/autonomous-work": {
       "description": "Let the agent keep working while the user is away: a thorough planning pass that settles the scope and asks everything only the user can answer, a quick check for questions, permissions and known blockers before the user leaves, ways of getting past blockers without the user, a list of blocker checks that grows with every unexpected blocker, and one report on return with the blockers last.",
       "path": "recipes/workflow/autonomous-work",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/workflow/autonomous-work",
+          "key": "workflow/autonomous-work",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {
@@ -2601,6 +2714,13 @@
     "workflow/github-projects": {
       "description": "The GitHub Issues and Projects v2 workflow: how issues are written, picked up, moved across a board's Status column, and closed, with action skills for creating an issue, picking one to work on, and filing tech debt, and for creating, amending and reviewing goals that several issues work toward.",
       "path": "recipes/workflow/github-projects",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/workflow/github-projects",
+          "key": "workflow/github-projects",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-a658405ab7b1ac54cb0344648a7334ce4b43ac917fd60a1d576f237c48fd5931",
@@ -3078,6 +3198,13 @@
     "workflow/sources-of-truth": {
       "description": "Which artifact answers which question (docs for now, decision records for decisions, the tracker for process), how authority passes between them, and fixing a stale doc line on sight; plus the /decide command, which records a ruling the user has made in every issue, doc, agent instruction and decision record it affects, once the user approves the list of exact changes.",
       "path": "recipes/workflow/sources-of-truth",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/workflow/sources-of-truth",
+          "key": "workflow/sources-of-truth",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "dependencies": {
@@ -3177,6 +3304,13 @@
     "workflow/sub-agent-delegation": {
       "description": "The orchestrator-and-sub-agent working pattern that the other recipes cite: the main session reasons, decides and talks to the user, and delegates execution to background sub-agents, with sub-agents on lower model tiers. Also ships the \"Delegation Brief\" partial for commands that delegate work.",
       "path": "recipes/workflow/sub-agent-delegation",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/workflow/sub-agent-delegation",
+          "key": "workflow/sub-agent-delegation",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-6841b6f61a9a62d84152bc0fcfe246af35b7f75001527d6addf55e51068f8387",
@@ -3231,6 +3365,13 @@
     "workflow/task-files": {
       "description": "Per-branch task files: one working-notes file per git branch, with skills for starting a task, resuming one, updating it before a session ends, carrying remaining work into a follow-up branch, and a /wrap-up command that brings a session to a clean stopping point and sets up the next sessions.",
       "path": "recipes/workflow/task-files",
+      "replacements": [
+        {
+          "declared": "github://sous-io/the-pantry/workflow/task-files",
+          "key": "workflow/task-files",
+          "repo": "github.com/sous-io/the-pantry"
+        }
+      ],
       "versions": {
         "1.0.0": {
           "hash": "sha256-b22d870884cfbb62e1b145903d4d8e59e039b3a6460d228171f3a8badf9bb897",
