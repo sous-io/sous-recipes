@@ -59,24 +59,69 @@ namespaces:
       them. Nothing here is expected to work without heavy modification, and
       any recipe may change completely or disappear between versions.
 
-recipes:
-  - recipes/core/sous-skills
-  - recipes/communication/control-flow
-  - recipes/communication/plain-speech
-  - recipes/communication/agent-conduct
-  - recipes/workflow/sub-agent-delegation
-  - recipes/workflow/task-files
-  - recipes/workflow/autonomous-work
-  - recipes/workflow/github-projects
-  - recipes/workflow/sources-of-truth
-  - recipes/workflow/agent-memory
-  - recipes/tool-usage/automated-browser-tasks
-  - recipes/tool-usage/chatgpt-images
-  - recipes/tool-usage/claude-code
-  - recipes/tool-usage/cloudflare-tunnels
-  - recipes/cli/command-design
-  - recipes/reasoning/evidence-and-verification
-  - recipes/engineering/design-tenets
-  - recipes/quality/build-and-check-speed
-  - recipes/omakase/house
-  - recipes/experimental/batch-inference
+recipes: []
+
+# Every recipe moved: core to the sous repository itself, everything else to
+# sous-io/the-pantry (each one patch version higher there). Projects move
+# automatically when they upgrade sous.
+retired:
+  core/sous-skills:
+    replacements:
+      - github://sous-io/sous/core/sous-skills
+  communication/control-flow:
+    replacements:
+      - github://sous-io/the-pantry/communication/control-flow
+  communication/plain-speech:
+    replacements:
+      - github://sous-io/the-pantry/communication/plain-speech
+  communication/agent-conduct:
+    replacements:
+      - github://sous-io/the-pantry/communication/agent-conduct
+  workflow/sub-agent-delegation:
+    replacements:
+      - github://sous-io/the-pantry/workflow/sub-agent-delegation
+  workflow/task-files:
+    replacements:
+      - github://sous-io/the-pantry/workflow/task-files
+  workflow/autonomous-work:
+    replacements:
+      - github://sous-io/the-pantry/workflow/autonomous-work
+  workflow/github-projects:
+    replacements:
+      - github://sous-io/the-pantry/workflow/github-projects
+  workflow/sources-of-truth:
+    replacements:
+      - github://sous-io/the-pantry/workflow/sources-of-truth
+  workflow/agent-memory:
+    replacements:
+      - github://sous-io/the-pantry/workflow/agent-memory
+  tool-usage/automated-browser-tasks:
+    replacements:
+      - github://sous-io/the-pantry/tool-usage/automated-browser-tasks
+  tool-usage/chatgpt-images:
+    replacements:
+      - github://sous-io/the-pantry/tool-usage/chatgpt-images
+  tool-usage/claude-code:
+    replacements:
+      - github://sous-io/the-pantry/tool-usage/claude-code
+  tool-usage/cloudflare-tunnels:
+    replacements:
+      - github://sous-io/the-pantry/tool-usage/cloudflare-tunnels
+  cli/command-design:
+    replacements:
+      - github://sous-io/the-pantry/cli/command-design
+  reasoning/evidence-and-verification:
+    replacements:
+      - github://sous-io/the-pantry/reasoning/evidence-and-verification
+  engineering/design-tenets:
+    replacements:
+      - github://sous-io/the-pantry/engineering/design-tenets
+  quality/build-and-check-speed:
+    replacements:
+      - github://sous-io/the-pantry/quality/build-and-check-speed
+  omakase/house:
+    replacements:
+      - github://sous-io/the-pantry/omakase/house
+  experimental/batch-inference:
+    replacements:
+      - github://sous-io/the-pantry/experimental/batch-inference

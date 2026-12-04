@@ -1,5 +1,14 @@
 # sous-recipes
 
+> **This repository is retired.** Every recipe moved:
+>
+> - `core/sous-skills` is published by the sous repository itself: https://github.com/sous-io/sous
+> - every other recipe is published by **the-pantry**, each one patch version higher: https://github.com/sous-io/the-pantry
+>
+> A project moves automatically the first time it runs a newer sous (1.3.0 or later). Nothing here is
+> deleted: every version ever published stays readable through its tag and `sous.index.json`, so an
+> older sous can still restore a pinned recipe.
+
 The official [sous](https://github.com/sous-io/sous) recipe repository.
 
 A **recipe** is a versioned bundle of agent configuration: skills, memories,
